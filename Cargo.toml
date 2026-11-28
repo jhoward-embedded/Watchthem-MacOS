@@ -1,0 +1,21 @@
+[package]
+name = "watchthem_macos"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.22"
+image = { version = "0.25", default-features = false, features = ["ico", "png", "jpeg", "webp"] }
+regex = "1"
+tao = "0.37"
+ureq = "3"
+url = "2.5"
+wry = "0.57"
+
+[package.metadata.bundle]
+name = "WatchThem"
+identifier = "com.watchthem.macos"
+icon = ["assets/icon.icns"]
+category = "Video"
+short_description = "Fullscreen kiosk for WatchThem"
+long_description = "Displays the WatchThem website in a borderless fullscreen native macOS window."
